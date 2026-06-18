@@ -1,0 +1,11 @@
+firstname = input("Account for your first name: ")
+print( "Firstname:",firstname)
+lastname = input("Account for your last name: ")
+print("Lastname:",lastname)
+print()
+
+age = int(input("Account for your age: "))
+print("I am",age,"years old")
+print()
+height = float(input("Account for your height in metres: "))
+print("My height is",height, "metres")
