@@ -1,4 +1,4 @@
-#Standard Library Functions- They exist
+#Standard Library Functions-
 from unittest import result
 
 number = max(90, 50,39,39,200)
@@ -19,6 +19,6 @@ def employee(name,age,position):
 employee("Mary",22,"Manager")
 employee("Wanda",40,"CEO")
 employee("Alvin",30,"Admin")
-employee("Zainab",27,"Receptionist")
+employee("Zainab",27,"Receptionist")#parameters
 employee("Elena",33,"Trainer")
 
